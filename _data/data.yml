@@ -30,7 +30,8 @@ projects:
   assignments:
     - title: FinInsight
       link: https://github.com/AmbientZw/FinInsight
-      tagline: 腾讯犀牛鸟开源人才培养计划 · 行业研报分析与问答
+      program: 腾讯犀牛鸟开源人才培养计划
+      tagline: 行业研报分析与问答
       details: |
         - 用 pdfplumber 解析研报 PDF，接入腾讯混元 Hy3 生成标注出处页码的结构化摘要，支持流式问答和多报告对比。
         - 用规则核对数字及单位、审计引用页码，结合模型评分进行七维自动评测，并用 75 个样本验证评测结果。

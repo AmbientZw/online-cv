@@ -227,6 +227,19 @@ p {
     color: darken($theme-color, 15%);
   }
   .projects-section {
+    .project-title {
+      font-size: 19px;
+      font-weight: 700;
+
+      a {
+        color: inherit;
+      }
+    }
+    .project-program {
+      font-weight: 700;
+      color: darken($theme-color, 15%);
+      margin-bottom: 4px;
+    }
     .intro {
       margin-bottom: 30px;
     }
