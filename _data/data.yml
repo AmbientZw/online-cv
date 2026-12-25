@@ -15,12 +15,14 @@ education:
       details: |
         **GPA：** 4.31 / 5.00
 
+        **荣誉：** 在校期间获得人民奖学金
+
         **核心课程：** Python、C++、数学分析、高等代数、概率论与数理统计
 
 experiences:
   title: 竞赛经历
   info:
-    - role: CANN 算子开发挑战赛
+    - role: 华为 CANN 算子开发挑战赛
       company: 江山赛区 32 强
 
 projects:
@@ -28,7 +30,13 @@ projects:
   assignments:
     - title: FinInsight
       link: https://github.com/AmbientZw/FinInsight
-      tagline: 参加腾讯犀牛鸟开源人才培养计划，完成 FinInsight 项目。
+      tagline: 腾讯犀牛鸟开源人才培养计划 · 行业研报分析与问答
+      details: |
+        - 用 pdfplumber 解析研报 PDF，接入腾讯混元 Hy3 生成标注出处页码的结构化摘要，支持流式问答和多报告对比。
+        - 用规则核对数字及单位、审计引用页码，结合模型评分进行七维自动评测，并用 75 个样本验证评测结果。
     - title: 慧眼音医
       link: https://github.com/kub-inst/HuiYanYinYi
-      tagline: 参与面向视障用户的 iOS 开源应用。项目使用 Swift、SwiftUI 和 SwiftData，结合手机摄像头与 AI 辅助识别药品，并提供用药提醒（2026.05–2026.06）。
+      tagline: 面向视障用户的 iOS 药品识别与用药辅助应用（2026.05–2026.06）
+      details: |
+        - 负责 iOS 原生端架构，搭建 SwiftUI 界面与 SwiftData 数据层，参与模块联调和测试。
+        - 集成 AVFoundation 相机和 Apple Vision 实时矩形检测，根据药盒的位置与大小提供语音引导，在取景合适时自动抓拍。
