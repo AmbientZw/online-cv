@@ -51,16 +51,21 @@
 
 \resumesection{项目经历}
 \entry{{\large\color{accent}FinInsight}}{\href{https://github.com/AmbientZw/FinInsight}{GitHub 项目仓库}}{\textbf{\color{accent}腾讯犀牛鸟开源人才培养计划}}
-\begin{itemize}
-  \item 用 pdfplumber 解析研报 PDF，接入腾讯混元 Hy3 生成标注出处页码的结构化摘要，支持流式问答和多报告对比。
-  \item 用规则核对数字及单位、审计引用页码，结合模型评分进行七维自动评测，并用 75 个样本验证评测结果。
-\end{itemize}
-\vspace{4pt}
-\entry{{\large\color{accent}慧眼音医}}{2026.05 -- 2026.06}{无障碍用药辅助应用｜Swift、SwiftUI、SwiftData}
-\begin{itemize}
-  \item 负责面向视障用户的 iOS 原生端架构，搭建 SwiftUI 界面与 SwiftData 数据层，参与模块联调和测试。
-  \item 集成 AVFoundation 相机和 Apple Vision 实时矩形检测，根据药盒的位置与大小提供语音引导，在取景合适时自动抓拍。
-  \item \href{https://github.com/kub-inst/HuiYanYinYi}{GitHub 项目仓库}
-\end{itemize}
+\textbf{项目描述}\quad 面向行业研报的智能分析系统，支持带出处的摘要、指标图表、流式问答和多报告对比。\par
+\textbf{主要工作}
+\begin{enumerate}[leftmargin=1.6em,topsep=3pt,itemsep=2pt]
+  \item \textbf{研报解析与生成}\quad 用 pdfplumber 提取 PDF 文本，接入腾讯混元 Hy3 生成带原文页码的结构化摘要。
+  \item \textbf{数字与引用校验}\quad 用规则比对摘要中的数值和单位，审计引用页码，将无法匹配原文的数字标为疑点。
+  \item \textbf{自动评测}\quad 结合规则校验与模型评分，对输出进行七维评测。用 75 个样本验证评测体系，质量等级与评测得分的 Spearman 秩相关系数为 0.941。
+\end{enumerate}
+\vspace{8pt}
+\entry{{\large\color{accent}慧眼音医}}{\href{https://github.com/kub-inst/HuiYanYinYi}{GitHub 项目仓库}}{2026.05 -- 2026.06}
+\textbf{项目描述}\quad 面向视障用户的 iOS 用药辅助应用，支持语音引导拍摄、药品识别、说明书播报和用药提醒。\par
+\textbf{主要工作}
+\begin{enumerate}[leftmargin=1.6em,topsep=3pt,itemsep=2pt]
+  \item \textbf{iOS 架构}\quad 负责原生端架构，使用 SwiftUI 搭建界面、SwiftData 管理本地数据，并参与模块联调和实机测试。
+  \item \textbf{实时药盒检测}\quad 集成 AVFoundation 相机视频流和 Apple Vision 矩形检测，根据药盒位置和大小判断取景状态。
+  \item \textbf{无障碍拍摄}\quad 根据检测结果播报手机移动方向，药盒居中且尺寸合适时自动抓拍，降低视障用户手动对焦和取景的操作负担。
+\end{enumerate}
 
 \end{document}
