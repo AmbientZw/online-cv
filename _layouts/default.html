@@ -1,34 +1,22 @@
 ---
-#Add "layout: compress" here to compress the html code
 ---
-<!DOCTYPE html>
-<!--[if IE 8]> <html lang="en" class="ie8"> <![endif]-->
-<!--[if IE 9]> <html lang="en" class="ie9"> <![endif]-->
-<!--[if !IE]><!-->
-<html lang="en"> <!--<![endif]-->
-{% include head.html %}
-
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/resume.css' | relative_url }}">
+</head>
 <body>
-  <button onclick="print()" class="print-button d-print-none">
-    <i class="fas fa-file-pdf"></i>Print
-  </button>
-
-  <button onclick="generatePDF()" class="pdf-button d-print-none" id="pdfButton">
-    <i class="fas fa-file-pdf"></i>PDF
-  </button>
-
-  <div class="wrapper">
-    {% include sidebar.html %}
-
-    <div class="main-wrapper">
-      {{ content }}
-    </div>
-  </div>
-
-  {% include footer.html %}
-
-  {% include scripts.html %}
-  <script src="{{ site.baseurl }}/assets/js/pdf-generator.js"></script>
+  {% assign profile = site.data.data.sidebar %}
+  <main class="resume">
+    <header class="resume-header">
+      <h1>{{ profile.name }}</h1>
+      <p>{{ profile.tagline }}</p>
+      <p><a href="https://github.com/{{ profile.github }}">github.com/{{ profile.github }}</a><span class="pdf-link"> ｜ <a href="{{ profile.pdf | relative_url }}">简历 PDF</a></span></p>
+    </header>
+    {{ content }}
+  </main>
 </body>
-
 </html>

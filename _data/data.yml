@@ -40,7 +40,7 @@ projects:
         3. **自动评测**　结合规则校验与模型评分，对输出进行七维评测。用 75 个样本验证评测体系，质量等级与评测得分的 Spearman 秩相关系数为 0.941。
     - title: 慧眼音医
       link: https://github.com/kub-inst/HuiYanYinYi
-      tagline: 2026.05–2026.06
+      time: 2026.05–2026.06
       details: |
         面向视障用户的 iOS 用药辅助应用，支持语音引导拍摄、药品识别、说明书播报和用药提醒。
 
