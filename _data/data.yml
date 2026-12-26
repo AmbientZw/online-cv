@@ -7,7 +7,7 @@ sidebar:
   pdf: assets/cv/zhou-wei-resume.pdf
 
 education:
-  title: 教育背景
+  title: 教育经历
   info:
     - degree: 人工智能专业（本科在读）
       university: 南京大学
@@ -15,15 +15,14 @@ education:
       details: |
         **GPA：** 4.31 / 5.00
 
-        **荣誉：** 在校期间获得人民奖学金
-
         **核心课程：** Python、C++、数学分析、高等代数、概率论与数理统计
 
         **英语：** 托福 5.5/6（110/120）
 
 experiences:
-  title: 竞赛经历
+  title: 荣誉奖项
   info:
+    - role: 人民奖学金
     - role: 华为 CANN 算子开发挑战赛
       company: 江山赛区 32 强
 
@@ -34,9 +33,7 @@ projects:
       link: https://github.com/AmbientZw/FinInsight
       program: 腾讯犀牛鸟开源人才培养计划
       details: |
-        **项目描述**　面向行业研报的智能分析系统，支持带出处的摘要、指标图表、流式问答和多报告对比。
-
-        **主要工作**
+        面向行业研报的智能分析系统，支持带出处的摘要、指标图表、流式问答和多报告对比。
 
         1. **研报解析与生成**　用 pdfplumber 提取 PDF 文本，接入腾讯混元 Hy3 生成带原文页码的结构化摘要。
         2. **数字与引用校验**　用规则比对摘要中的数值和单位，审计引用页码，将无法匹配原文的数字标为疑点。
@@ -45,9 +42,7 @@ projects:
       link: https://github.com/kub-inst/HuiYanYinYi
       tagline: 2026.05–2026.06
       details: |
-        **项目描述**　面向视障用户的 iOS 用药辅助应用，支持语音引导拍摄、药品识别、说明书播报和用药提醒。
-
-        **主要工作**
+        面向视障用户的 iOS 用药辅助应用，支持语音引导拍摄、药品识别、说明书播报和用药提醒。
 
         1. **iOS 架构**　负责原生端架构，使用 SwiftUI 搭建界面、SwiftData 管理本地数据，并参与模块联调和实机测试。
         2. **实时药盒检测**　集成 AVFoundation 相机视频流和 Apple Vision 矩形检测，根据药盒位置和大小判断取景状态。
